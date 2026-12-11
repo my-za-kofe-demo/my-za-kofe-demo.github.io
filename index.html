@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Мы за кофе — демо нового сайта</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Демо-концепт сайта кофейни «Мы за кофе» у метро Новопеределкино: меню с ценами, предзаказ «заберу через 10 минут», карта гостя в Telegram.">
+<meta name="description" content="Демо-концепт сайта кофейни «Мы за кофе» у метро Новопеределкино: меню с ценами, отзывы гостей, карта гостя в Telegram.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="«Мы за кофе» — демо нового сайта">
-<meta property="og:description" content="Концепт: меню с ценами, предзаказ онлайн, электронная карта лояльности в Telegram.">
+<meta property="og:description" content="Концепт: меню с ценами, фото зала, электронная карта лояльности в Telegram.">
 <meta property="og:url" content="https://my-za-kofe-demo.github.io/">
 <meta property="og:image" content="https://my-za-kofe-demo.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -125,8 +125,6 @@ nav.main a:hover{color:var(--sage-d)}
 .sz[aria-pressed="true"]{background:var(--sky);color:var(--ink)}
 .pr{display:flex;align-items:center;gap:10px;margin-left:auto}
 .price{font-weight:800;white-space:nowrap}
-.add{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);font-size:20px;font-weight:600;cursor:pointer;line-height:1;display:grid;place-items:center;transition:background .15s,color .15s}
-.add:hover,.add.done{background:var(--ink);color:#fff}
 
 /* loyalty */
 .loy-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
@@ -158,39 +156,6 @@ nav.main a:hover{color:var(--sage-d)}
 .tg-btn{border:0;background:var(--white);color:#2A83C6;border-radius:12px;padding:10px;font-weight:700;font-size:14px;cursor:pointer}
 .tg-btn:hover{background:#F4F8F8}
 .msg.gift{background:#FFF7E0}
-
-/* preorder */
-.pre{background:var(--ink);color:#fff}
-.pre h2{color:#fff}
-.pre .lead{color:#B9C8CB}
-.pre .h-label{color:var(--sky)}
-.pre-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px;align-items:start}
-.panel{background:var(--white);color:var(--ink);border-radius:22px;padding:22px}
-.panel h3{font:400 19px/1.2 'Jost',sans-serif;text-transform:uppercase;letter-spacing:.1em;margin:0 0 12px}
-.cart-empty{color:var(--muted);font-size:15px;padding:6px 0 4px}
-.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.chip{border:0;background:var(--sky-l);color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;cursor:pointer}
-.chip:hover{background:var(--sky)}
-.cart-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
-.cart-row .n{flex:1;font-weight:700;font-size:15px;min-width:0}
-.cart-row .n small{display:block;font-weight:400;color:var(--muted)}
-.qty{display:flex;align-items:center;gap:6px}
-.qty button{width:30px;height:30px;border-radius:50%;border:0;background:var(--sky-l);color:var(--ink);font-weight:800;cursor:pointer}
-.qty span{min-width:18px;text-align:center;font-weight:800}
-.cart-row .s{width:72px;text-align:right;font-weight:800}
-.total{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font-weight:800;font-size:18px}
-label.f{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
-.inp{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--mist);outline:none}
-.inp:focus{border-color:var(--ink);background:#fff}
-.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.seg input{position:absolute;opacity:0;pointer-events:none}
-.seg label{display:block;text-align:center;border-radius:12px;padding:10px 4px;background:var(--mist);border:1.5px solid var(--line);font-weight:700;font-size:14px;cursor:pointer}
-.seg input:checked+label{background:var(--ink);border-color:var(--ink);color:#fff}
-.seg input:focus-visible+label{outline:2px solid var(--sage);outline-offset:2px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.err{color:#B8324F;font-size:13.5px;margin-top:8px;min-height:1em}
-.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin-top:14px}
-.consent input{margin-top:3px;accent-color:var(--ink)}
 
 /* reviews */
 .rev-top{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:22px}
@@ -229,14 +194,6 @@ footer p{margin:8px 0 0}
 .wa-float svg{width:30px;height:30px;color:#fff}
 .mbar{display:none}
 
-/* modal */
-.modal{position:fixed;inset:0;z-index:100;background:rgba(31,38,41,.55);display:none;align-items:center;justify-content:center;padding:20px}
-.modal.open{display:flex}
-.mbox{background:var(--white);border-radius:24px;max-width:420px;width:100%;padding:28px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.25)}
-.mbox .ok{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;margin:0 auto 14px;font-size:28px}
-.mbox h3{font:400 22px/1.2 'Jost',sans-serif;text-transform:uppercase;letter-spacing:.1em}
-.mbox p{color:var(--muted);margin:10px 0 20px}
-
 /* responsive */
 @media (max-width:980px){
   nav.main,.hdr-phone{display:none}
@@ -244,7 +201,7 @@ footer p{margin:8px 0 0}
   .mnav{position:fixed;top:68px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--line);padding:8px 20px 18px;z-index:39;flex-direction:column}
   .mnav.open{display:flex}
   .mnav a{padding:12px 0;text-decoration:none;font-weight:700;font-size:18px;border-bottom:1px solid var(--line)}
-  .hero-grid,.loy-grid,.pre-grid,.ct-grid,.love-grid{grid-template-columns:1fr}
+  .hero-grid,.loy-grid,.ct-grid,.love-grid{grid-template-columns:1fr}
   .hero-photo{max-width:460px;margin:0 auto;width:100%}
   .facts{grid-template-columns:1fr 1fr}
   .rev-grid{grid-template-columns:1fr}
@@ -263,9 +220,7 @@ footer p{margin:8px 0 0}
   .mbar .wa{flex:none;width:50px;height:50px;border-radius:50%;background:#25D366;display:grid;place-items:center}
   .mbar .wa svg{width:26px;height:26px;color:#fff}
   body{padding-bottom:76px}
-  .seg{grid-template-columns:repeat(2,1fr)}
   .item .th{width:72px;height:72px}
-  .two{grid-template-columns:1fr}
   .screen{min-height:0}
   .chat{padding-bottom:22px}
   .sleeve{height:72px}
@@ -297,16 +252,16 @@ footer p{margin:8px 0 0}
   <div class="wrap hdr">
     <a class="logo" href="#top" aria-label="Мы за кофе, на главную"><svg aria-hidden="true"><use href="#i-cup"/></svg><span class="w"><b>Мы за кофе</b><span>кофейня</span></span></a>
     <nav class="main" aria-label="Разделы">
-      <a href="#menu">Меню</a><a href="#loyalty">Бонусы</a><a href="#preorder">Предзаказ</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+      <a href="#menu">Меню</a><a href="#loyalty">Бонусы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
     </nav>
     <div class="hdr-right">
       <a class="hdr-phone" href="tel:+79999642104">+7 999 964-21-04</a>
-      <a class="btn btn-main" href="#preorder">Заказать заранее</a>
+      <a class="btn btn-main" href="#loyalty">Карта гостя</a>
       <button class="burger" aria-label="Меню" aria-expanded="false" id="burger"><span></span><span></span><span></span></button>
     </div>
   </div>
   <nav class="mnav" id="mnav" aria-label="Разделы">
-    <a href="#menu">Меню</a><a href="#loyalty">Бонусы</a><a href="#preorder">Предзаказ</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+    <a href="#menu">Меню</a><a href="#loyalty">Бонусы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
   </nav>
 </header>
 
@@ -317,10 +272,10 @@ footer p{margin:8px 0 0}
       <div class="h-label">Кофейня · 100 м от метро Новопеределкино</div>
       <h1>Мы за кофе</h1>
       <p class="sub">а ещё за сырники, шакшуку и&nbsp;десерты</p>
-      <p class="lead">Капучино и раф, матча и какао, завтраки и паста. Закажите заранее по дороге к метро и заберите без очереди.</p>
+      <p class="lead">Капучино и раф, матча и какао, завтраки и паста. Уютный зал в двух минутах от метро, можно прийти с собакой.</p>
       <div class="hero-cta">
-        <a class="btn btn-main" href="#preorder">Заберу через 10 минут</a>
-        <a class="btn btn-ghost" href="#menu">Смотреть меню</a>
+        <a class="btn btn-main" href="#menu">Смотреть меню</a>
+        <a class="btn btn-ghost" href="#contacts">Как добраться</a>
       </div>
       <a class="rating" href="https://yandex.ru/maps/org/181018576990/reviews/" target="_blank" rel="noopener"><span class="num">5.0</span><span class="stars">★★★★★</span><span>1 498 оценок на Яндекс Картах</span></a>
     </div>
@@ -382,7 +337,7 @@ footer p{margin:8px 0 0}
   <div class="wrap">
     <div class="h-label">Меню</div>
     <h2>Кофе, завтраки и&nbsp;не&nbsp;только</h2>
-    <p class="lead">Позиции и цены с вашей карточки на Яндекс Картах (там отмечено, что меню давно не обновлялось). Выберите объём и нажмите «+», чтобы добавить в предзаказ.</p>
+    <p class="lead">Позиции и цены с вашей карточки на Яндекс Картах (там отмечено, что меню давно не обновлялось). У напитков можно выбрать объём.</p>
     <div class="tabs" role="tablist" id="tabs">
       <button class="tab" role="tab" aria-selected="true" data-cat="milk">Кофе с молоком</button>
       <button class="tab" role="tab" aria-selected="false" data-cat="black">Чёрный кофе</button>
@@ -429,39 +384,6 @@ footer p{margin:8px 0 0}
         </div>
       </div>
       <p class="note" style="text-align:center;margin-top:12px">Макет. Настоящий бот делается после согласования.</p>
-    </div>
-  </div>
-</section>
-
-<section class="pre" id="preorder">
-  <div class="wrap">
-    <div class="h-label">Предзаказ</div>
-    <h2>Заберу через 10 минут</h2>
-    <p class="lead">Соберите заказ по дороге, укажите, когда придёте, и заберите без очереди. Оплата на месте.</p>
-    <div class="pre-grid">
-      <div class="panel">
-        <h3>Ваш заказ</h3>
-        <div id="cart"></div>
-        <div class="quick" id="quick"></div>
-        <div class="total"><span>Итого</span><span id="total">0 ₽</span></div>
-      </div>
-      <form class="panel" id="preForm" novalidate>
-        <h3>Когда заберёте</h3>
-        <div class="seg" role="radiogroup" aria-label="Время">
-          <input type="radio" name="t" id="t10" value="через 10 минут" checked><label for="t10">10 мин</label>
-          <input type="radio" name="t" id="t20" value="через 20 минут"><label for="t20">20 мин</label>
-          <input type="radio" name="t" id="t30" value="через 30 минут"><label for="t30">30 мин</label>
-          <input type="radio" name="t" id="tx" value="ко времени"><label for="tx">Ко времени</label>
-        </div>
-        <div id="atTime" hidden><label class="f" for="time">Во сколько</label><input class="inp" type="time" id="time" min="08:00" max="22:00"></div>
-        <div class="two">
-          <div><label class="f" for="name">Имя</label><input class="inp" id="name" autocomplete="given-name" placeholder="Анна"></div>
-          <div><label class="f" for="tel">Телефон</label><input class="inp" id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00"></div>
-        </div>
-        <label class="consent"><input type="checkbox" id="agree"> Согласен на обработку персональных данных (на настоящем сайте здесь будет ссылка на политику)</label>
-        <div class="err" id="err" role="alert"></div>
-        <button class="btn btn-main" type="submit" style="width:100%;margin-top:6px;background:var(--sage-d)">Отправить предзаказ</button>
-      </form>
     </div>
   </div>
 </section>
@@ -523,17 +445,8 @@ footer p{margin:8px 0 0}
 <a class="wa-float" href="https://wa.me/79671656262" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
 <div class="mbar">
-  <a class="btn btn-main" href="#preorder">Заказать заранее</a>
+  <a class="btn btn-main" href="#menu">Меню</a>
   <a class="wa" href="https://wa.me/79671656262" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
-</div>
-
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
-  <div class="mbox">
-    <div class="ok">✓</div>
-    <h3 id="mTitle">Это демо</h3>
-    <p id="mText">На настоящем сайте заказ сразу придёт администратору в Telegram.</p>
-    <button class="btn btn-main" id="mClose">Понятно</button>
-  </div>
 </div>
 
 <script>
@@ -572,7 +485,7 @@ footer p{margin:8px 0 0}
     {id:'tea',cat:'tea',n:'Листовой чай',d:'300 или 600 мл',s:[['300 мл',210],['600 мл',310]],ic:'tea'}
   ];
   var byId={};MENU.forEach(function(m){byId[m.id]=m});
-  var sel={},cart={};
+  var sel={};
   function rub(n){return n.toLocaleString('ru-RU').replace(/\s/g,' ')+' ₽'}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
@@ -580,11 +493,10 @@ footer p{margin:8px 0 0}
   var grid=document.getElementById('menuGrid'),curCat='milk';
   function renderMenu(){
     grid.innerHTML=MENU.filter(function(m){return m.cat===curCat}).map(function(m){
-      var k=sel[m.id]||0,key=m.id+'|'+k,th=m.img?'<img src="'+IMG[m.img]+'" alt="'+esc(m.n)+'" loading="lazy">':ico(m.ic);
+      var k=sel[m.id]||0,th=m.img?'<img src="'+IMG[m.img]+'" alt="'+esc(m.n)+'" loading="lazy">':ico(m.ic);
       var sizes=m.s.length>1?'<div class="sizes">'+m.s.map(function(s,i){return '<button type="button" class="sz" data-id="'+m.id+'" data-i="'+i+'" aria-pressed="'+(i===k)+'">'+esc(s[0])+'</button>'}).join('')+'</div>':(m.s[0][0]?'<span class="note">'+esc(m.s[0][0])+'</span>':'');
       return '<div class="item"><div class="th">'+th+'</div><div class="body"><h3>'+esc(m.n)+'</h3><p>'+esc(m.d)+'</p>'+
-        '<div class="meta">'+sizes+'<div class="pr"><span class="price">'+rub(m.s[k][1])+'</span>'+
-        '<button class="add'+(cart[key]?' done':'')+'" data-id="'+m.id+'" aria-label="Добавить '+esc(m.n)+'">'+(cart[key]?'✓':'+')+'</button></div></div></div></div>';
+        '<div class="meta">'+sizes+'<div class="pr"><span class="price">'+rub(m.s[k][1])+'</span></div></div></div></div>';
     }).join('');
   }
   document.getElementById('tabs').addEventListener('click',function(e){
@@ -593,61 +505,8 @@ footer p{margin:8px 0 0}
     curCat=b.dataset.cat;renderMenu();
   });
   grid.addEventListener('click',function(e){
-    var z=e.target.closest('.sz');if(z){sel[z.dataset.id]=+z.dataset.i;renderMenu();return}
-    var b=e.target.closest('.add');if(!b)return;
-    addItem(b.dataset.id+'|'+(sel[b.dataset.id]||0));renderMenu();
+    var z=e.target.closest('.sz');if(z){sel[z.dataset.id]=+z.dataset.i;renderMenu()}
   });
-
-  // корзина
-  var cartEl=document.getElementById('cart'),quick=document.getElementById('quick'),totalEl=document.getElementById('total');
-  function info(key){var p=key.split('|'),m=byId[p[0]],s=m.s[+p[1]];return {n:m.n,u:s[0],p:s[1]}}
-  function addItem(key){cart[key]=(cart[key]||0)+1;renderCart()}
-  function renderCart(){
-    var keys=Object.keys(cart).filter(function(k){return cart[k]>0});
-    if(!keys.length)cartEl.innerHTML='<div class="cart-empty">Пока пусто. Добавьте позиции из меню или выберите быстро:</div>';
-    else cartEl.innerHTML=keys.map(function(k){var it=info(k);
-      return '<div class="cart-row"><div class="n">'+esc(it.n)+(it.u?'<small>'+esc(it.u)+'</small>':'')+'</div>'+
-      '<div class="qty"><button type="button" data-d="-1" data-k="'+k+'" aria-label="Меньше">−</button><span>'+cart[k]+'</span><button type="button" data-d="1" data-k="'+k+'" aria-label="Больше">+</button></div>'+
-      '<div class="s">'+rub(it.p*cart[k])+'</div></div>'}).join('');
-    totalEl.textContent=rub(keys.reduce(function(s,k){return s+info(k).p*cart[k]},0));
-    quick.innerHTML=['cap|0','raf|0','flt|0','syr|0','sha|0'].filter(function(k){return !cart[k]}).map(function(k){return '<button type="button" class="chip" data-k="'+k+'">+ '+esc(info(k).n)+'</button>'}).join('');
-  }
-  cartEl.addEventListener('click',function(e){
-    var b=e.target.closest('button[data-d]');if(!b)return;
-    var k=b.dataset.k;cart[k]=Math.max(0,(cart[k]||0)+(+b.dataset.d));
-    if(!cart[k])delete cart[k];
-    renderCart();renderMenu();
-  });
-  quick.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;addItem(b.dataset.k);renderMenu()});
-
-  // время
-  var atTime=document.getElementById('atTime');
-  document.querySelectorAll('input[name=t]').forEach(function(r){r.addEventListener('change',function(){atTime.hidden=!document.getElementById('tx').checked})});
-
-  // форма
-  var form=document.getElementById('preForm'),err=document.getElementById('err');
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var name=document.getElementById('name').value.trim(),tel=document.getElementById('tel').value.replace(/\D/g,'');
-    var msg='';
-    if(!Object.keys(cart).length)msg='Добавьте хотя бы одну позицию.';
-    else if(document.getElementById('tx').checked&&!document.getElementById('time').value)msg='Укажите время.';
-    else if(!name)msg='Укажите имя.';
-    else if(tel.length<10)msg='Проверьте номер телефона.';
-    else if(!document.getElementById('agree').checked)msg='Нужно согласие на обработку данных.';
-    err.textContent=msg;if(msg)return;
-    var when=document.querySelector('input[name=t]:checked').value;
-    if(when==='ко времени')when='к '+document.getElementById('time').value;
-    openModal('Это демо','Спасибо, '+name+'! На настоящем сайте заказ ('+totalEl.textContent+', заберёте '+when+') сразу придёт бариста в Telegram, а вам — подтверждение.');
-  });
-
-  // модалка
-  var modal=document.getElementById('modal');
-  function openModal(t,x){document.getElementById('mTitle').textContent=t;document.getElementById('mText').textContent=x;modal.classList.add('open');document.getElementById('mClose').focus()}
-  function closeModal(){modal.classList.remove('open')}
-  document.getElementById('mClose').addEventListener('click',closeModal);
-  modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()});
 
   // лояльность
   var stampsEl=document.getElementById('stamps'),n=0,TOTAL=6;
@@ -676,7 +535,7 @@ footer p{margin:8px 0 0}
   burger.addEventListener('click',function(){var o=mnav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
   mnav.addEventListener('click',function(e){if(e.target.tagName==='A'){mnav.classList.remove('open');burger.setAttribute('aria-expanded','false')}});
 
-  renderMenu();renderCart();renderStamps();
+  renderMenu();renderStamps();
 })();
 </script>
 </body>
